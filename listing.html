@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Liste</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+    <h2>👥 Étudiants</h2>
+
+    <input type="text" id="search" placeholder="Rechercher..." onkeyup="filtrer()">
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nom</th>
+                <th>Prénom</th>
+                <th>Matricule</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="liste"></tbody>
+    </table>
+
+    <p onclick="go('index.html')">⬅ Retour</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
